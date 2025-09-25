@@ -3,8 +3,8 @@ POST http://localhost:4000/patients
 Content-Type:application/json
 
 {
-  "name": "John Deo with billing account",
-  "email": "john_billing@email.com",
+  "name": "John Deo ",
+  "email": "john_kafka@email.com",
   "address": "123 main street IND",
   "dateOfBirth": "1995-09-09",
   "registeredDate": "2025-11-23"
